@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://korpacksupply.com/sitemap.xml
