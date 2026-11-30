@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KorPack Supply | Direct South Korea Packaging Sourcing for US Brands & Distributors</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1F3A'/%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M25 11.5a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4a2 2 0 0 0-1 1.73v9a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.73Z'/%3E%3Cpath d='m7.3 10.5 8.7 5 8.7-5'/%3E%3Cpath d='M16 26.5v-11'/%3E%3C/g%3E%3C/svg%3E" />
   <meta name="description" content="Direct South Korea flexible and cosmetic packaging sourcing for US brands and distributors. ISO & CGMP certified partner factories, KORUS FTA origin support (0% Base MFN Duty & MPF Waiver), flexible MOQs, and 3-4 week lead times." />
   <meta property="og:title" content="KorPack Supply — Direct South Korea Packaging Sourcing" />
   <meta property="og:description" content="Custom laminated stand-up pouches, high-barrier films, spout pouches, and cosmetic packaging direct from ISO & CGMP certified Korean factories." />
@@ -585,7 +586,9 @@
       <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 text-slate-300">
         <span class="font-display font-bold text-white">KorPack Supply</span>
         <span class="text-slate-600">|</span>
-        <span>Global Sourcing &amp; Export, South Korea</span>
+        <span>Gyeonggi-do, Republic of Korea</span>
+        <span class="text-slate-600">|</span>
+        <span>US Business Hours Overlap Support</span>
         <span class="text-slate-600">|</span>
         <a href="mailto:jaemin@korpacksupply.com" class="text-sky-300 hover:text-sky-200 transition-colors">jaemin@korpacksupply.com</a>
       </div>
@@ -637,6 +640,7 @@
 
     function handleRfqSubmit(e) {
       e.preventDefault();
+      copyRfqText();
       const { subject, body } = buildRfqPayload();
       const mailto = `mailto:jaemin@korpacksupply.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       window.location.href = mailto;
