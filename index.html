@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KorPack Supply | Direct South Korea Packaging Sourcing for US Brands & Distributors</title>
+  <title>KorPack Supply | Direct South Korea Packaging Sourcing for US Brands &amp; Distributors</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1F3A'/%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M25 11.5a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4a2 2 0 0 0-1 1.73v9a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.73Z'/%3E%3Cpath d='m7.3 10.5 8.7 5 8.7-5'/%3E%3Cpath d='M16 26.5v-11'/%3E%3C/g%3E%3C/svg%3E" />
-  <meta name="description" content="Direct South Korea flexible and cosmetic packaging sourcing for US brands and distributors. ISO & CGMP certified partner factories, KORUS FTA origin support (0% Base MFN Duty & MPF Waiver), flexible MOQs, and 3-4 week lead times." />
+  <meta name="description" content="Direct South Korea flexible and cosmetic packaging sourcing for US brands and distributors. ISO & CGMP certified partner factories, KORUS FTA origin support (0% KORUS Base Tariff & MPF Exemption), flexible MOQs, and 3-4 week lead times." />
   <meta property="og:title" content="KorPack Supply — Direct South Korea Packaging Sourcing" />
   <meta property="og:description" content="Custom laminated stand-up pouches, high-barrier films, spout pouches, and cosmetic packaging direct from ISO & CGMP certified Korean factories." />
   <meta property="og:type" content="website" />
@@ -13,7 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -29,8 +29,8 @@
             },
           },
           fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'Noto Sans KR', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Noto Sans KR', 'Inter', 'system-ui', 'sans-serif'],
           },
         },
       },
@@ -42,6 +42,9 @@
         linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
       background-size: 40px 40px;
+    }
+    html[lang="ko"] body {
+      word-break: keep-all;
     }
   </style>
 </head>
@@ -60,20 +63,44 @@
             </svg>
           </div>
           <div class="leading-tight">
-            <span class="block font-display font-bold text-navy-900 text-base tracking-tight">KorPack Supply</span>
-            <span class="block text-[11px] font-medium text-slate-500 tracking-wide uppercase">South Korea Packaging Sourcing</span>
+            <span class="block font-display font-bold text-navy-900 text-base tracking-tight" translate="no">KorPack Supply</span>
+            <span class="block text-[11px] font-medium text-slate-500 tracking-wide uppercase" data-i18n="nav_subtitle">South Korea Packaging Sourcing</span>
           </div>
         </a>
 
         <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-          <a href="#capabilities" class="hover:text-navy-900 transition-colors">Capabilities</a>
-          <a href="#why-korea" class="hover:text-navy-900 transition-colors">Why Korea &amp; QC</a>
-          <a href="#process" class="hover:text-navy-900 transition-colors">Process</a>
-          <a href="#rfq" class="hover:text-navy-900 transition-colors">Contact</a>
+          <a href="#capabilities" class="hover:text-navy-900 transition-colors" data-i18n="nav_capabilities">Capabilities</a>
+          <a href="#why-korea" class="hover:text-navy-900 transition-colors" data-i18n="nav_why_korea">Why Korea &amp; QC</a>
+          <a href="#process" class="hover:text-navy-900 transition-colors" data-i18n="nav_process">Process</a>
+          <a href="#rfq" class="hover:text-navy-900 transition-colors" data-i18n="nav_contact">Contact</a>
         </nav>
 
-        <div class="flex items-center gap-3">
-          <a href="#rfq" class="inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 rounded-lg shadow-sm transition-colors">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- EN | KO Language Toggle -->
+          <div
+            class="inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold"
+            role="group"
+            aria-label="Language switcher"
+            translate="no"
+          >
+            <button
+              type="button"
+              id="langBtnEn"
+              onclick="setLanguage('en')"
+              aria-pressed="true"
+              class="px-2.5 py-1 rounded-md transition-colors cursor-pointer bg-navy-900 text-white shadow-sm"
+            >EN</button>
+            <span class="text-slate-300 select-none px-0.5">|</span>
+            <button
+              type="button"
+              id="langBtnKo"
+              onclick="setLanguage('ko')"
+              aria-pressed="false"
+              class="px-2.5 py-1 rounded-md transition-colors cursor-pointer text-slate-600 hover:text-navy-900"
+            >KO</button>
+          </div>
+
+          <a href="#rfq" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 rounded-lg shadow-sm transition-colors" data-i18n="nav_cta">
             Request Sample Kit
           </a>
         </div>
@@ -92,41 +119,41 @@
         <div class="lg:col-span-7">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-sky-200 text-xs font-semibold tracking-wide uppercase mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            Direct South Korea Manufacturing &bull; KORUS FTA Origin Support
+            <span data-i18n="hero_badge">Direct South Korea Manufacturing &bull; KORUS FTA Origin Support</span>
           </div>
 
-          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-[1.12] text-white">
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-[1.15] text-white" data-i18n="hero_title">
             Direct South Korea Packaging Sourcing for US Brands &amp; Distributors
           </h1>
 
-          <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-            Partner directly with audited, ISO- and CGMP-certified Korean packaging converters. Leverage <strong class="text-white font-semibold">Direct South Korea Manufacturing</strong> backed by <strong class="text-white font-semibold">KORUS FTA origin support (0% Base MFN Duty &amp; MPF Waiver)</strong>, <strong class="text-white font-semibold">consistent print &amp; barrier quality</strong>, and <strong class="text-white font-semibold">flexible MOQs</strong> built for growing brands and US distributors.
+          <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl" data-i18n-html="hero_desc">
+            Partner directly with pre-screened, ISO- and CGMP-certified Korean packaging converters. Leverage <strong class="text-white font-semibold">Direct South Korea Manufacturing</strong> backed by <strong class="text-white font-semibold">KORUS FTA origin support (0% KORUS Base Tariff &amp; MPF Exemption)</strong>, <strong class="text-white font-semibold">consistent print &amp; barrier quality</strong>, and <strong class="text-white font-semibold">flexible <span translate="no">MOQ</span>s</strong> built for growing brands and US distributors.
           </p>
 
           <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
             <a href="#rfq" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-navy-950 bg-white hover:bg-slate-100 rounded-lg shadow-md transition-colors">
-              Request Sample Kit
+              <span data-i18n="hero_cta_primary">Request Sample Kit</span>
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
               </svg>
             </a>
-            <a href="#capabilities" class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 rounded-lg transition-colors">
+            <a href="#capabilities" class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 rounded-lg transition-colors" data-i18n="hero_cta_secondary">
               View Core Capabilities
             </a>
           </div>
 
           <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-6 max-w-xl">
             <div>
-              <p class="font-display font-bold text-2xl text-white">0% Base</p>
-              <p class="text-xs text-slate-400 mt-1">MFN Duty &amp; MPF Waiver</p>
+              <p class="font-display font-bold text-2xl text-white" data-i18n="stat1_val">0% KORUS Duty</p>
+              <p class="text-xs text-slate-400 mt-1" data-i18n="stat1_label">Base Tariff &amp; MPF Exemption</p>
             </div>
             <div>
-              <p class="font-display font-bold text-2xl text-white">3–4 Wks</p>
-              <p class="text-xs text-slate-400 mt-1">Production Lead Time (FOB Korea)</p>
+              <p class="font-display font-bold text-2xl text-white" data-i18n="stat2_val">3–4 Wks</p>
+              <p class="text-xs text-slate-400 mt-1" data-i18n-html="stat2_label">Production Lead Time (<span translate="no">FOB</span> Korea)</p>
             </div>
             <div>
-              <p class="font-display font-bold text-2xl text-white">ISO / CGMP</p>
-              <p class="text-xs text-slate-400 mt-1">Audited Partner Facilities</p>
+              <p class="font-display font-bold text-2xl text-white" translate="no">ISO / CGMP</p>
+              <p class="text-xs text-slate-400 mt-1" data-i18n="stat3_label">Certified Partner Facilities</p>
             </div>
           </div>
         </div>
@@ -136,29 +163,29 @@
           <div class="bg-navy-900/90 border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
             <div class="flex items-center justify-between pb-4 border-b border-white/10">
               <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-sky-300">Supply Chain Snapshot</p>
-                <h2 class="font-display font-bold text-lg text-white mt-0.5">Operational Sourcing Metrics</h2>
+                <p class="text-xs font-semibold uppercase tracking-wider text-sky-300" data-i18n="snap_eyebrow">Supply Chain Snapshot</p>
+                <h2 class="font-display font-bold text-lg text-white mt-0.5" data-i18n="snap_title">Operational Sourcing Metrics</h2>
               </div>
-              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-xs font-semibold border border-emerald-400/20">Direct Export</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-xs font-semibold border border-emerald-400/20" data-i18n="snap_badge">Direct Export</span>
             </div>
 
             <!-- 4 Operational Metrics Grid -->
             <div class="mt-5 grid grid-cols-2 gap-3">
               <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
                 <p class="font-display font-bold text-xl text-white">45+</p>
-                <p class="text-xs text-slate-300 mt-0.5 leading-snug">Vetted Korean Partner Plants</p>
+                <p class="text-xs text-slate-300 mt-0.5 leading-snug" data-i18n="metric1_label">Pre-screened Korean Partner Plants</p>
               </div>
               <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
                 <p class="font-display font-bold text-xl text-white">100%</p>
-                <p class="text-xs text-slate-300 mt-0.5 leading-snug">Made in South Korea</p>
+                <p class="text-xs text-slate-300 mt-0.5 leading-snug" data-i18n="metric2_label">Made in South Korea</p>
               </div>
               <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
-                <p class="font-display font-bold text-xl text-white">24h</p>
-                <p class="text-xs text-slate-300 mt-0.5 leading-snug">Quote Turnaround</p>
+                <p class="font-display font-bold text-xl text-white" data-i18n="metric3_val">24h</p>
+                <p class="text-xs text-slate-300 mt-0.5 leading-snug" data-i18n="metric3_label">Initial Response</p>
               </div>
               <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
-                <p class="font-display font-bold text-xl text-white">Flexible</p>
-                <p class="text-xs text-slate-300 mt-0.5 leading-snug">Trial MOQs</p>
+                <p class="font-display font-bold text-xl text-white" data-i18n="metric4_val">Flexible</p>
+                <p class="text-xs text-slate-300 mt-0.5 leading-snug" data-i18n-html="metric4_label">Trial <span translate="no">MOQ</span>s</p>
               </div>
             </div>
 
@@ -168,8 +195,8 @@
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
                 </span>
                 <div>
-                  <p class="font-semibold text-white">KORUS FTA Origin Support</p>
-                  <p class="text-slate-400 text-xs mt-0.5">Full South Korea Certificate of Origin documentation supporting 0% Base MFN Duty &amp; MPF Waiver on qualifying US imports.</p>
+                  <p class="font-semibold text-white" data-i18n="snap_b1_title">KORUS FTA Origin Support</p>
+                  <p class="text-slate-400 text-xs mt-0.5" data-i18n="snap_b1_desc">We provide KORUS FTA Certificate of Origin (C/O) documentation per shipment, eliminating base MFN duties (3%–5.3% to 0%) and waiving the 0.3464% CBP Merchandise Processing Fee (MPF), subject to applicable U.S. federal surcharges.</p>
                 </div>
               </li>
               <li class="flex items-start gap-3">
@@ -177,8 +204,8 @@
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
                 </span>
                 <div>
-                  <p class="font-semibold text-white">FDA 21 CFR Compliant Materials</p>
-                  <p class="text-slate-400 text-xs mt-0.5">High-barrier films, solvent-free lamination, and cleanroom cosmetic packaging manufactured to US food-contact &amp; cosmetic standards.</p>
+                  <p class="font-semibold text-white" data-i18n="snap_b2_title">FDA 21 CFR Compliant Materials</p>
+                  <p class="text-slate-400 text-xs mt-0.5" data-i18n="snap_b2_desc">High-barrier films, solvent-free lamination, and cleanroom cosmetic packaging manufactured to US food-contact &amp; cosmetic standards.</p>
                 </div>
               </li>
               <li class="flex items-start gap-3">
@@ -186,15 +213,15 @@
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
                 </span>
                 <div>
-                  <p class="font-semibold text-white">Audited Partner Manufacturing</p>
-                  <p class="text-slate-400 text-xs mt-0.5">Manufactured at Audited Korean Partner Facilities (ISO 9001, ISO 22000, CGMP) with dedicated English export management.</p>
+                  <p class="font-semibold text-white" data-i18n="snap_b3_title">Certified Partner Manufacturing</p>
+                  <p class="text-slate-400 text-xs mt-0.5" data-i18n-html="snap_b3_desc">Manufactured at Certified Korean Partner Facilities (<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>) with dedicated English export management.</p>
                 </div>
               </li>
             </ul>
 
             <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
-              <span>Direct inquiry: <strong class="text-slate-200">jaemin@korpacksupply.com</strong></span>
-              <a href="#rfq" class="text-sky-300 hover:text-sky-200 font-semibold whitespace-nowrap ml-2">Get Quote &rarr;</a>
+              <span><span data-i18n="snap_direct_label">Direct inquiry:</span> <strong class="text-slate-200" translate="no">jaemin@korpacksupply.com</strong></span>
+              <a href="#rfq" class="text-sky-300 hover:text-sky-200 font-semibold whitespace-nowrap ml-2" data-i18n="snap_quote_link">Get Quote &rarr;</a>
             </div>
           </div>
         </div>
@@ -206,11 +233,11 @@
   <section id="capabilities" class="py-20 lg:py-24 bg-slate-50 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl">
-        <p class="text-xs font-bold uppercase tracking-widest text-sky-700">Core Product Capabilities</p>
-        <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+        <p class="text-xs font-bold uppercase tracking-widest text-sky-700" data-i18n="cap_eyebrow">Core Product Capabilities</p>
+        <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-navy-900 tracking-tight" data-i18n="cap_title">
           Engineered Flexible &amp; Cosmetic Packaging
         </h2>
-        <p class="mt-3 text-slate-600 text-base leading-relaxed">
+        <p class="mt-3 text-slate-600 text-base leading-relaxed" data-i18n="cap_desc">
           We match each project with specialized Korean partner factories—combining precision converting, consistent color reproduction, and dependable barrier performance.
         </p>
       </div>
@@ -227,23 +254,23 @@
                   <path d="M9 12h6" />
                 </svg>
               </div>
-              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">Flexible Pouches</span>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md" data-i18n="c1_tag">Flexible Pouches</span>
             </div>
 
-            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">Custom Laminated Stand-up Pouches</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900" data-i18n="c1_title">Custom Laminated Stand-up Pouches</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed" data-i18n="c1_desc">
               Shelf-ready stand-up, flat-bottom (box), and gusseted pouches printed up to 10 colors via rotogravure or short-run digital print. Ideal for specialty coffee, supplements, functional powders, snacks, and pet treats.
             </p>
 
             <ul class="mt-5 space-y-2 text-xs text-slate-600">
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Matte, soft-touch, spot gloss, and metallic finishes</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>One-way degassing coffee valves, press-to-close &amp; pocket zippers</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>PET/AL/PE, PET/VMPET/PE, and recyclable mono-PE structures</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c1_li1">Matte, soft-touch, spot gloss, and metallic finishes</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c1_li2">One-way degassing coffee valves, press-to-close &amp; pocket zippers</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c1_li3">PET/AL/PE, PET/VMPET/PE, and recyclable mono-PE structures</span></li>
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-            <span class="font-medium text-slate-500">Typical MOQ: 5,000 – 10,000+ pcs</span>
-            <a href="#rfq" onclick="selectProduct('Custom Laminated Stand-up Pouches')" class="font-semibold text-navy-900 hover:text-sky-700">Request Samples &rarr;</a>
+            <span class="font-medium text-slate-500" data-i18n-html="c1_moq">Typical <span translate="no">MOQ</span>: 5,000 – 10,000+ pcs</span>
+            <a href="#rfq" onclick="selectProduct('Custom Laminated Stand-up Pouches')" class="font-semibold text-navy-900 hover:text-sky-700" data-i18n="c1_link">Request Samples &rarr;</a>
           </div>
         </article>
 
@@ -258,23 +285,23 @@
                   <path d="M9 6h11v12H9" />
                 </svg>
               </div>
-              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">Rollstock &amp; Film</span>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md" data-i18n="c2_tag">Rollstock &amp; Film</span>
             </div>
 
-            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">High-Barrier Films</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900" data-i18n="c2_title">High-Barrier Films</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed" data-i18n="c2_desc">
               Precision-engineered multi-layer barrier rollstock and lidding films built for high-speed VFFS, HFFS, stick-pack, and sachet filling lines with tight gauge tolerance and reliable seal integrity.
             </p>
 
             <ul class="mt-5 space-y-2 text-xs text-slate-600">
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Ultra-low OTR &amp; WVTR foil, EVOH, and ALOX barrier structures</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>High-heat retort, frozen, and hot-fill sealant formulations</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>FDA 21 CFR Compliant Materials &amp; solvent-free lamination options</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c2_li1">Ultra-low OTR &amp; WVTR foil, EVOH, and ALOX barrier structures</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c2_li2">High-heat retort, frozen, and hot-fill sealant formulations</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c2_li3">FDA 21 CFR Compliant Materials &amp; solvent-free lamination options</span></li>
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-            <span class="font-medium text-slate-500">Custom slit widths &amp; 3&quot;/6&quot; cores</span>
-            <a href="#rfq" onclick="selectProduct('High-Barrier Films')" class="font-semibold text-navy-900 hover:text-sky-700">Request Spec Sheet &rarr;</a>
+            <span class="font-medium text-slate-500" data-i18n="c2_moq">Custom slit widths &amp; 3&quot;/6&quot; cores</span>
+            <a href="#rfq" onclick="selectProduct('High-Barrier Films')" class="font-semibold text-navy-900 hover:text-sky-700" data-i18n="c2_link">Request Spec Sheet &rarr;</a>
           </div>
         </article>
 
@@ -289,23 +316,23 @@
                   <path d="M6 7h12l1.5 13a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1L6 7Z" />
                 </svg>
               </div>
-              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">Liquid &amp; Refill</span>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md" data-i18n="c3_tag">Liquid &amp; Refill</span>
             </div>
 
-            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">Spout Pouches</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900" data-i18n="c3_title">Spout Pouches</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed" data-i18n="c3_desc">
               Leak-tested liquid packaging engineered for beverages, functional gels, sauces, baby food, and eco-friendly personal care refills—reducing shipping weight and plastic usage versus rigid bottles.
             </p>
 
             <ul class="mt-5 space-y-2 text-xs text-slate-600">
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Top-center &amp; corner fitments (8.6mm to 33mm spout diameters)</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Tamper-evident, flip-top, and child-safe anti-choke caps</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Burst, drop, and vacuum leak QC performed on every lot</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c3_li1">Top-center &amp; corner fitments (8.6mm to 33mm spout diameters)</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c3_li2">Tamper-evident, flip-top, and child-safe anti-choke caps</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c3_li3">Burst, drop, and vacuum leak QC performed on every lot</span></li>
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-            <span class="font-medium text-slate-500">50ml to 5L custom capacities</span>
-            <a href="#rfq" onclick="selectProduct('Spout Pouches')" class="font-semibold text-navy-900 hover:text-sky-700">Request Samples &rarr;</a>
+            <span class="font-medium text-slate-500" data-i18n="c3_moq">50ml to 5L custom capacities</span>
+            <a href="#rfq" onclick="selectProduct('Spout Pouches')" class="font-semibold text-navy-900 hover:text-sky-700" data-i18n="c3_link">Request Samples &rarr;</a>
           </div>
         </article>
 
@@ -321,23 +348,23 @@
                   <path d="M7 12h10" />
                 </svg>
               </div>
-              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">K-Beauty Grade</span>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md" data-i18n="c4_tag">K-Beauty Grade</span>
             </div>
 
-            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">Cosmetic &amp; Skincare Packaging</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900" data-i18n="c4_title">Cosmetic &amp; Skincare Packaging</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed" data-i18n-html="c4_desc">
               Access Korea&rsquo;s world-leading cosmetics packaging ecosystem directly. From precision airless pumps and soft-touch PE/ABL tubes to luxury bottles, jars, and foil sample sachets.
             </p>
 
             <ul class="mt-5 space-y-2 text-xs text-slate-600">
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Airless pump bottles, dropper bottles, PCR jars &amp; squeeze tubes</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>In-house silk-screen printing, hot stamping, frosting &amp; UV coating</li>
-              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700"></span>Manufactured by CGMP &amp; ISO 22716-aligned Korean specialists</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c4_li1">Airless pump bottles, dropper bottles, PCR jars &amp; squeeze tubes</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c4_li2">In-house silk-screen printing, hot stamping, frosting &amp; UV coating</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-navy-700 shrink-0"></span><span data-i18n="c4_li3">Manufactured by CGMP &amp; ISO 22716-aligned Korean specialists</span></li>
             </ul>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-            <span class="font-medium text-slate-500">Stock &amp; custom tooling available</span>
-            <a href="#rfq" onclick="selectProduct('Cosmetic & Skincare Packaging')" class="font-semibold text-navy-900 hover:text-sky-700">Request Catalog &rarr;</a>
+            <span class="font-medium text-slate-500" data-i18n="c4_moq">Stock &amp; custom tooling available</span>
+            <a href="#rfq" onclick="selectProduct('Cosmetic & Skincare Packaging')" class="font-semibold text-navy-900 hover:text-sky-700" data-i18n="c4_link">Request Catalog &rarr;</a>
           </div>
         </article>
       </div>
@@ -349,26 +376,26 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-start">
         <div class="lg:col-span-5">
-          <p class="text-xs font-bold uppercase tracking-widest text-sky-700">Why Korea &amp; Quality Assurance</p>
-          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          <p class="text-xs font-bold uppercase tracking-widest text-sky-700" data-i18n="why_eyebrow">Why Korea &amp; Quality Assurance</p>
+          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-navy-900 tracking-tight" data-i18n="why_title">
             Factory-Direct Quality Without the Overseas Friction
           </h2>
-          <p class="mt-4 text-slate-600 leading-relaxed">
+          <p class="mt-4 text-slate-600 leading-relaxed" data-i18n="why_p1">
             South Korea&rsquo;s Gyeonggi industrial corridor is home to decades-old packaging converters serving global food, coffee, and K-beauty brands—yet most high-craft factories lack dedicated English export teams.
           </p>
-          <p class="mt-3 text-slate-600 leading-relaxed">
-            KorPack Supply bridges that gap directly on the ground, giving US distributors and brands transparent factory pricing with zero language or quality-control blind spots.
+          <p class="mt-3 text-slate-600 leading-relaxed" data-i18n-html="why_p2">
+            <span translate="no">KorPack Supply</span> bridges that gap directly on the ground, giving US distributors and brands transparent factory pricing with zero language or quality-control blind spots.
           </p>
 
           <div class="mt-8 p-5 rounded-xl bg-slate-50 border border-slate-200">
-            <p class="text-xs font-bold uppercase tracking-wider text-navy-900">Partner Manufacturing Compliance</p>
-            <p class="text-xs text-slate-600 mt-1 mb-3">Manufactured at Audited Korean Partner Facilities (ISO 9001, ISO 22000, CGMP)</p>
-            <div class="flex flex-wrap gap-2">
+            <p class="text-xs font-bold uppercase tracking-wider text-navy-900" data-i18n="why_comp_title">Partner Manufacturing Compliance</p>
+            <p class="text-xs text-slate-600 mt-1 mb-3" data-i18n-html="why_comp_desc">Manufactured at Certified Korean Partner Facilities (<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>)</p>
+            <div class="flex flex-wrap gap-2" translate="no">
               <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900">ISO 9001</span>
               <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900">ISO 22000</span>
               <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900">CGMP</span>
               <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900">KORUS FTA C/O</span>
-              <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900">FDA 21 CFR Compliant Materials</span>
+              <span class="px-3 py-1.5 rounded-md bg-white border border-slate-200 text-xs font-semibold text-navy-900" data-i18n="badge_fda">FDA 21 CFR Compliant Materials</span>
             </div>
           </div>
         </div>
@@ -378,9 +405,9 @@
             <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center mb-4">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="m9 12 2 2 4-4" /></svg>
             </div>
-            <h3 class="font-display font-bold text-lg text-navy-900">Strict On-Site QC</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Every production batch undergoes seal-strength, drop/leak, dimensional, and color-consistency inspection before leaving our audited Korean partner facilities (ISO 9001, ISO 22000, CGMP).
+            <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="qa1_title">Partner Factory QC Standards</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n-html="qa1_desc">
+              Partner facilities perform pre-shipment seal-strength, leak/drop, dimensional, and print color checks under their <span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, and <span translate="no">CGMP</span> quality systems, supported by pre-shipment photo and video verification.
             </p>
           </div>
 
@@ -388,9 +415,9 @@
             <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center mb-4">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
             </div>
-            <h3 class="font-display font-bold text-lg text-navy-900">3–4 Weeks Production Lead Time (FOB Korea)</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Rapid cylinder engraving and efficient production scheduling deliver 3–4 weeks production lead time (FOB Korea), with direct ocean and air freight options from Busan/Incheon to major US ports.
+            <h3 class="font-display font-bold text-lg text-navy-900" data-i18n-html="qa2_title">3–4 Weeks Production Lead Time (<span translate="no">FOB</span> Korea)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n-html="qa2_desc">
+              Standard production typically takes 3–4 weeks (<span translate="no">FOB</span> Korea) after artwork and tooling approval (custom molds/peak seasons quoted separately), with direct ocean and air freight from Busan/Incheon to major US ports.
             </p>
           </div>
 
@@ -398,8 +425,8 @@
             <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center mb-4">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
             </div>
-            <h3 class="font-display font-bold text-lg text-navy-900">Dedicated English Export Managing</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="qa3_title">Dedicated English Export Managing</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="qa3_desc">
               Work with one responsive English-speaking export manager in Korea who coordinates dielines, prepress proofing, factory audits, and US customs paperwork end-to-end.
             </p>
           </div>
@@ -408,9 +435,9 @@
             <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center mb-4">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg>
             </div>
-            <h3 class="font-display font-bold text-lg text-navy-900">KORUS FTA Origin Support</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Full Korea-US Free Trade Agreement Certificate of Origin documentation helps US importers claim 0% Base MFN Duty &amp; Merchandise Processing Fee (MPF) waiver on qualifying goods.
+            <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="qa4_title">KORUS FTA Origin Support</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="qa4_desc">
+              We provide KORUS FTA Certificate of Origin (C/O) documentation per shipment, eliminating base MFN duties (3%–5.3% to 0%) and waiving the 0.3464% CBP Merchandise Processing Fee (MPF), subject to applicable U.S. federal surcharges.
             </p>
           </div>
         </div>
@@ -419,29 +446,29 @@
       <!-- 4-Step Process Strip -->
       <div id="process" class="mt-16 pt-14 border-t border-slate-200">
         <div class="text-center max-w-xl mx-auto">
-          <p class="text-xs font-bold uppercase tracking-widest text-sky-700">Simple Onboarding</p>
-          <h3 class="mt-1 font-display font-bold text-2xl text-navy-900">From Sample Kit to US Port Delivery</h3>
+          <p class="text-xs font-bold uppercase tracking-widest text-sky-700" data-i18n="proc_eyebrow">Simple Onboarding</p>
+          <h3 class="mt-1 font-display font-bold text-2xl text-navy-900" data-i18n="proc_title">From Sample Kit to US Port Delivery</h3>
         </div>
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div class="p-5 rounded-xl border border-slate-200 bg-white">
-            <span class="text-xs font-bold text-sky-700">STEP 01</span>
-            <h4 class="font-display font-bold text-navy-900 mt-1">Spec Review &amp; Sample Kit</h4>
-            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Share target dimensions, barrier needs, and volume. We ship curated Korean stock samples for hands-on testing.</p>
+            <span class="text-xs font-bold text-sky-700" translate="no">STEP 01</span>
+            <h4 class="font-display font-bold text-navy-900 mt-1" data-i18n="st1_title">Spec Review &amp; Sample Kit</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="st1_desc">Share target dimensions, barrier needs, and volume. We ship curated Korean stock samples for hands-on testing.</p>
           </div>
           <div class="p-5 rounded-xl border border-slate-200 bg-white">
-            <span class="text-xs font-bold text-sky-700">STEP 02</span>
-            <h4 class="font-display font-bold text-navy-900 mt-1">Transparent Quote &amp; Proof</h4>
-            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Receive FOB/DDP itemized pricing within 24 hours plus dieline prepress verification and print proof approval.</p>
+            <span class="text-xs font-bold text-sky-700" translate="no">STEP 02</span>
+            <h4 class="font-display font-bold text-navy-900 mt-1" data-i18n="st2_title">Transparent Quote &amp; Proof</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n-html="st2_desc">Receive initial sourcing feedback and itemized <span translate="no">FOB</span>/<span translate="no">DDP</span> quote timeline within 1 business day, followed by dieline prepress verification and print proof approval.</p>
           </div>
           <div class="p-5 rounded-xl border border-slate-200 bg-white">
-            <span class="text-xs font-bold text-sky-700">STEP 03</span>
-            <h4 class="font-display font-bold text-navy-900 mt-1">Production &amp; Lot QC</h4>
-            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">3–4 weeks production lead time (FOB Korea) at audited partner facilities with photo/video QC reports prior to dispatch.</p>
+            <span class="text-xs font-bold text-sky-700" translate="no">STEP 03</span>
+            <h4 class="font-display font-bold text-navy-900 mt-1" data-i18n="st3_title">Production &amp; Lot QC</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n-html="st3_desc">Typical 3–4 weeks production lead time (<span translate="no">FOB</span> Korea) at certified partner facilities with pre-shipment photo/video QC verification.</p>
           </div>
           <div class="p-5 rounded-xl border border-slate-200 bg-white">
-            <span class="text-xs font-bold text-sky-700">STEP 04</span>
-            <h4 class="font-display font-bold text-navy-900 mt-1">KORUS FTA Shipping</h4>
-            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Air express or ocean freight from Busan/Incheon with full commercial invoice, packing list, and KORUS FTA C/O.</p>
+            <span class="text-xs font-bold text-sky-700" translate="no">STEP 04</span>
+            <h4 class="font-display font-bold text-navy-900 mt-1" data-i18n="st4_title">KORUS FTA Shipping</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n-html="st4_desc">Air express or ocean freight from Busan/Incheon with full commercial invoice, packing list, and <span translate="no">KORUS FTA</span> C/O.</p>
           </div>
         </div>
       </div>
@@ -454,22 +481,22 @@
       <div class="grid lg:grid-cols-12 gap-12 items-start">
         <!-- Left Info Column -->
         <div class="lg:col-span-5">
-          <p class="text-xs font-bold uppercase tracking-widest text-sky-300">Sample Kit &amp; RFQ</p>
-          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+          <p class="text-xs font-bold uppercase tracking-widest text-sky-300" data-i18n="rfq_eyebrow">Sample Kit &amp; RFQ</p>
+          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-white tracking-tight" data-i18n="rfq_title">
             Request a Physical Sample Kit or Custom Quote
           </h2>
-          <p class="mt-4 text-slate-300 leading-relaxed text-sm sm:text-base">
+          <p class="mt-4 text-slate-300 leading-relaxed text-sm sm:text-base" data-i18n="rfq_desc">
             Evaluating a Korea packaging backup or quoting a new SKU? Tell us your target product and estimated volume—we typically respond within one business day with matched factory options and sample kit dispatch details.
           </p>
 
           <!-- Direct Contact Box with One-Click Copy -->
           <div class="mt-8 p-6 rounded-2xl bg-navy-900 border border-white/15">
-            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Direct Export Desk</p>
-            <p class="font-display font-bold text-lg text-white mt-1">Jaemin Chun</p>
-            <p class="text-xs text-slate-400">Founder &amp; Export Manager &bull; KorPack Supply</p>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400" data-i18n="desk_label">Direct Export Desk</p>
+            <p class="font-display font-bold text-lg text-white mt-1" data-i18n="desk_name">Jaemin Chun</p>
+            <p class="text-xs text-slate-400" data-i18n-html="desk_role">Founder &amp; Export Manager &bull; <span translate="no">KorPack Supply</span></p>
 
             <div class="mt-5 flex flex-wrap items-center gap-2.5">
-              <a href="mailto:jaemin@korpacksupply.com?subject=Sample%20Kit%20%2F%20RFQ%20Inquiry%20-%20KorPack%20Supply" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-white/15 text-sm font-medium text-white transition-colors">
+              <a href="mailto:jaemin@korpacksupply.com?subject=Sample%20Kit%20%2F%20RFQ%20Inquiry%20-%20KorPack%20Supply" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-white/15 text-sm font-medium text-white transition-colors" translate="no">
                 <svg class="w-4 h-4 text-sky-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
                 jaemin@korpacksupply.com
               </a>
@@ -480,13 +507,13 @@
                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/30 text-xs font-semibold text-sky-200 transition-colors cursor-pointer"
               >
                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg>
-                <span id="copyEmailLabel">Copy Email</span>
+                <span id="copyEmailLabel" data-i18n="btn_copy_email">Copy Email</span>
               </button>
             </div>
 
             <div class="mt-5 pt-4 border-t border-white/10 text-xs text-slate-400 space-y-1.5">
-              <p><strong class="text-slate-200">Location:</strong> Gyeonggi-do / Seoul Metro, South Korea</p>
-              <p><strong class="text-slate-200">Response SLA:</strong> Within 24 business hours (US &amp; KST aligned)</p>
+              <p><strong class="text-slate-200" data-i18n="desk_loc_label">Location:</strong> <span data-i18n="desk_loc_val">Gyeonggi-do / Seoul Metro, South Korea</span></p>
+              <p><strong class="text-slate-200" data-i18n="desk_sla_label">Response SLA:</strong> <span data-i18n="desk_sla_val">Within 24 business hours (US &amp; KST aligned)</span></p>
             </div>
           </div>
         </div>
@@ -494,84 +521,84 @@
         <!-- Right RFQ Form -->
         <div class="lg:col-span-7">
           <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
-            <h3 class="font-display font-bold text-xl text-navy-900">Quick RFQ &amp; Sample Request</h3>
-            <p class="text-xs text-slate-500 mt-1">
-              Submitting opens your email client pre-addressed to <strong class="text-slate-700">jaemin@korpacksupply.com</strong> with your structured inquiry ready to send.
+            <h3 class="font-display font-bold text-xl text-navy-900" data-i18n="form_title">Quick RFQ &amp; Sample Request</h3>
+            <p class="text-xs text-slate-500 mt-1" data-i18n-html="form_subtitle">
+              Submitting opens your email client pre-addressed to <strong class="text-slate-700" translate="no">jaemin@korpacksupply.com</strong> with your structured inquiry ready to send.
             </p>
 
             <form id="rfqForm" class="mt-6 space-y-4" onsubmit="handleRfqSubmit(event)">
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="company" class="block text-xs font-semibold text-slate-700 mb-1.5">Company / Brand Name *</label>
-                  <input id="company" name="company" type="text" required placeholder="e.g., Pacific Packaging Co." class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
+                  <label for="company" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_company">Company / Brand Name *</label>
+                  <input id="company" name="company" type="text" required placeholder="e.g., Pacific Packaging Co." data-i18n-placeholder="ph_company" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
                 </div>
                 <div>
-                  <label for="contactName" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Name *</label>
-                  <input id="contactName" name="contactName" type="text" required placeholder="e.g., Alex Morgan" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
+                  <label for="contactName" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_name">Your Name *</label>
+                  <input id="contactName" name="contactName" type="text" required placeholder="e.g., Alex Morgan" data-i18n-placeholder="ph_name" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
                 </div>
               </div>
 
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="buyerType" class="block text-xs font-semibold text-slate-700 mb-1.5">Business Type</label>
+                  <label for="buyerType" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_btype">Business Type</label>
                   <select id="buyerType" name="buyerType" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition">
-                    <option value="US Packaging Distributor / Broker">US Packaging Distributor / Broker</option>
-                    <option value="Indie Beauty / Skincare Brand">Indie Beauty / Skincare Brand</option>
-                    <option value="Specialty Coffee / Tea Brand">Specialty Coffee / Tea Brand</option>
-                    <option value="Wellness / Supplement / Food Brand">Wellness / Supplement / Food Brand</option>
-                    <option value="Other US Importer / CPG">Other US Importer / CPG</option>
+                    <option value="US Packaging Distributor / Broker" data-i18n="opt_bt1">US Packaging Distributor / Broker</option>
+                    <option value="Indie Beauty / Skincare Brand" data-i18n="opt_bt2">Indie Beauty / Skincare Brand</option>
+                    <option value="Specialty Coffee / Tea Brand" data-i18n="opt_bt3">Specialty Coffee / Tea Brand</option>
+                    <option value="Wellness / Supplement / Food Brand" data-i18n="opt_bt4">Wellness / Supplement / Food Brand</option>
+                    <option value="Korean Packaging Manufacturer / Partner Inquiry" data-i18n="opt_bt5">Other US Importer / CPG</option>
                   </select>
                 </div>
                 <div>
-                  <label for="product" class="block text-xs font-semibold text-slate-700 mb-1.5">Target Packaging Product *</label>
+                  <label for="product" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_product">Target Packaging Product *</label>
                   <select id="product" name="product" required class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition">
-                    <option value="Custom Laminated Stand-up Pouches">Custom Laminated Stand-up Pouches</option>
-                    <option value="High-Barrier Films">High-Barrier Films / Rollstock</option>
-                    <option value="Spout Pouches">Spout Pouches</option>
-                    <option value="Cosmetic & Skincare Packaging">Cosmetic &amp; Skincare Packaging</option>
-                    <option value="Multiple Categories / Full Sample Kit">Multiple Categories / Full Sample Kit</option>
+                    <option value="Custom Laminated Stand-up Pouches" data-i18n="opt_p1">Custom Laminated Stand-up Pouches</option>
+                    <option value="High-Barrier Films" data-i18n="opt_p2">High-Barrier Films / Rollstock</option>
+                    <option value="Spout Pouches" data-i18n="opt_p3">Spout Pouches</option>
+                    <option value="Cosmetic & Skincare Packaging" data-i18n="opt_p4">Cosmetic &amp; Skincare Packaging</option>
+                    <option value="Multiple Categories / Full Sample Kit" data-i18n="opt_p5">Multiple Categories / Full Sample Kit</option>
                   </select>
                 </div>
               </div>
 
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="quantity" class="block text-xs font-semibold text-slate-700 mb-1.5">Estimated Order Quantity *</label>
+                  <label for="quantity" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_qty">Estimated Order Quantity *</label>
                   <select id="quantity" name="quantity" required class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition">
-                    <option value="Sample Kit First / Evaluating">Sample Kit First / Evaluating</option>
-                    <option value="5,000 – 25,000 units">5,000 – 25,000 units</option>
-                    <option value="25,000 – 100,000 units">25,000 – 100,000 units</option>
-                    <option value="100,000 – 500,000 units">100,000 – 500,000 units</option>
-                    <option value="500,000+ units / Ongoing Distributor Program">500,000+ units / Ongoing Distributor Program</option>
+                    <option value="Sample Kit First / Evaluating" data-i18n="opt_q1">Sample Kit First / Evaluating</option>
+                    <option value="5,000 – 25,000 units" data-i18n="opt_q2">5,000 – 25,000 units</option>
+                    <option value="25,000 – 100,000 units" data-i18n="opt_q3">25,000 – 100,000 units</option>
+                    <option value="100,000 – 500,000 units" data-i18n="opt_q4">100,000 – 500,000 units</option>
+                    <option value="500,000+ units / Ongoing Distributor Program" data-i18n="opt_q5">500,000+ units / Ongoing Distributor Program</option>
                   </select>
                 </div>
                 <div>
-                  <label for="destination" class="block text-xs font-semibold text-slate-700 mb-1.5">US Destination State / Port</label>
-                  <input id="destination" name="destination" type="text" placeholder="e.g., California / LA Port" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
+                  <label for="destination" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_dest">US Destination State / Port</label>
+                  <input id="destination" name="destination" type="text" placeholder="e.g., California / LA Port" data-i18n-placeholder="ph_dest" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition" />
                 </div>
               </div>
 
               <div>
-                <label for="notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Specifications, Dimensions, or Sample Kit Notes</label>
-                <textarea id="notes" name="notes" rows="3" placeholder="Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for a sample kit..." class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition"></textarea>
+                <label for="notes" class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lbl_notes">Specifications, Dimensions, or Sample Kit Notes</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for a sample kit..." data-i18n-placeholder="ph_notes" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none transition"></textarea>
               </div>
 
               <div class="pt-1 flex flex-col sm:flex-row gap-3">
                 <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 rounded-lg shadow-sm transition-colors cursor-pointer">
                   <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
-                  Send Inquiry via Email
+                  <span data-i18n="btn_submit">Send Inquiry via Email</span>
                 </button>
                 <button type="button" onclick="copyRfqText()" class="inline-flex items-center justify-center gap-1.5 px-4 py-3 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors cursor-pointer">
-                  <span id="copyRfqLabel">Copy Summary</span>
+                  <span id="copyRfqLabel" data-i18n="btn_copy_summary">Copy Summary</span>
                 </button>
               </div>
 
-              <div id="rfqFeedback" class="hidden p-3.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-800">
-                Your email client has been opened with your RFQ addressed to <strong>jaemin@korpacksupply.com</strong>. If it did not open automatically, click <strong>Copy Summary</strong> and email us directly.
+              <div id="rfqFeedback" class="hidden p-3.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-800" data-i18n-html="rfq_feedback">
+                Your email client has been opened with your RFQ addressed to <strong translate="no">jaemin@korpacksupply.com</strong>. If it did not open automatically, click <strong>Copy Summary</strong> and email us directly.
               </div>
 
-              <p class="pt-3 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed">
-                Complimentary stock samples are available for qualified buyers (international courier freight billed to buyer's FedEx/DHL account).
+              <p class="pt-3 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed" data-i18n="rfq_freight_note">
+                Stock samples may be provided subject to factory availability and buyer qualification (international courier freight billed to buyer's FedEx/DHL account).
               </p>
             </form>
           </div>
@@ -582,22 +609,418 @@
 
   <!-- Footer -->
   <footer class="bg-navy-950 border-t border-white/10 text-slate-400">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 text-slate-300">
-        <span class="font-display font-bold text-white">KorPack Supply</span>
-        <span class="text-slate-600">|</span>
-        <span>Gyeonggi-do, Republic of Korea</span>
-        <span class="text-slate-600">|</span>
-        <span>US Business Hours Overlap Support</span>
-        <span class="text-slate-600">|</span>
-        <a href="mailto:jaemin@korpacksupply.com" class="text-sky-300 hover:text-sky-200 transition-colors">jaemin@korpacksupply.com</a>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-xs">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 text-slate-300">
+          <span class="font-display font-bold text-white" translate="no">KorPack Supply</span>
+          <span class="text-slate-600">|</span>
+          <span data-i18n="footer_loc">Gyeonggi-do, Republic of Korea</span>
+          <span class="text-slate-600">|</span>
+          <span data-i18n="footer_hours">US Business Hours Overlap Support</span>
+          <span class="text-slate-600">|</span>
+          <a href="mailto:jaemin@korpacksupply.com" class="text-sky-300 hover:text-sky-200 transition-colors" translate="no">jaemin@korpacksupply.com</a>
+        </div>
+        <p class="text-slate-500">&copy; <span id="year"></span> <span translate="no">KorPack Supply</span>. All rights reserved.</p>
       </div>
-      <p class="text-slate-500">&copy; <span id="year"></span> KorPack Supply. All rights reserved.</p>
+      <p class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-500 leading-relaxed text-center sm:text-left" data-i18n="footer_disclaimer">
+        Listed MOQs, lead times, and certifications (ISO, CGMP, FDA 21 CFR) reflect partner factory capabilities and are subject to final specification review. U.S. duty rates and KORUS FTA eligibility depend on final HS classification and CBP regulations.
+      </p>
     </div>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    const I18N = {
+      en: {
+        _title: 'KorPack Supply | Direct South Korea Packaging Sourcing for US Brands & Distributors',
+        nav_subtitle: 'South Korea Packaging Sourcing',
+        nav_capabilities: 'Capabilities',
+        nav_why_korea: 'Why Korea & QC',
+        nav_process: 'Process',
+        nav_contact: 'Contact',
+        nav_cta: 'Request Sample Kit',
+
+        hero_badge: 'Direct South Korea Manufacturing • KORUS FTA Origin Support',
+        hero_title: 'Direct South Korea Packaging Sourcing for US Brands & Distributors',
+        hero_desc: 'Partner directly with pre-screened, ISO- and CGMP-certified Korean packaging converters. Leverage <strong class="text-white font-semibold">Direct South Korea Manufacturing</strong> backed by <strong class="text-white font-semibold">KORUS FTA origin support (0% KORUS Base Tariff &amp; MPF Exemption)</strong>, <strong class="text-white font-semibold">consistent print &amp; barrier quality</strong>, and <strong class="text-white font-semibold">flexible <span translate="no">MOQ</span>s</strong> built for growing brands and US distributors.',
+        hero_cta_primary: 'Request Sample Kit',
+        hero_cta_secondary: 'View Core Capabilities',
+        stat1_val: '0% KORUS Duty',
+        stat1_label: 'Base Tariff & MPF Exemption',
+        stat2_val: '3–4 Wks',
+        stat2_label: 'Production Lead Time (<span translate="no">FOB</span> Korea)',
+        stat3_label: 'Certified Partner Facilities',
+
+        snap_eyebrow: 'Supply Chain Snapshot',
+        snap_title: 'Operational Sourcing Metrics',
+        snap_badge: 'Direct Export',
+        metric1_label: 'Pre-screened Korean Partner Plants',
+        metric2_label: 'Made in South Korea',
+        metric3_val: '24h',
+        metric3_label: 'Initial Response',
+        metric4_val: 'Flexible',
+        metric4_label: 'Trial <span translate="no">MOQ</span>s',
+        snap_b1_title: 'KORUS FTA Origin Support',
+        snap_b1_desc: 'We provide KORUS FTA Certificate of Origin (C/O) documentation per shipment, eliminating base MFN duties (3%–5.3% to 0%) and waiving the 0.3464% CBP Merchandise Processing Fee (MPF), subject to applicable U.S. federal surcharges.',
+        snap_b2_title: 'FDA 21 CFR Compliant Materials',
+        snap_b2_desc: 'High-barrier films, solvent-free lamination, and cleanroom cosmetic packaging manufactured to US food-contact & cosmetic standards.',
+        snap_b3_title: 'Certified Partner Manufacturing',
+        snap_b3_desc: 'Manufactured at Certified Korean Partner Facilities (<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>) with dedicated English export management.',
+        snap_direct_label: 'Direct inquiry:',
+        snap_quote_link: 'Get Quote →',
+
+        cap_eyebrow: 'Core Product Capabilities',
+        cap_title: 'Engineered Flexible & Cosmetic Packaging',
+        cap_desc: 'We match each project with specialized Korean partner factories—combining precision converting, consistent color reproduction, and dependable barrier performance.',
+
+        c1_tag: 'Flexible Pouches',
+        c1_title: 'Custom Laminated Stand-up Pouches',
+        c1_desc: 'Shelf-ready stand-up, flat-bottom (box), and gusseted pouches printed up to 10 colors via rotogravure or short-run digital print. Ideal for specialty coffee, supplements, functional powders, snacks, and pet treats.',
+        c1_li1: 'Matte, soft-touch, spot gloss, and metallic finishes',
+        c1_li2: 'One-way degassing coffee valves, press-to-close & pocket zippers',
+        c1_li3: 'PET/AL/PE, PET/VMPET/PE, and recyclable mono-PE structures',
+        c1_moq: 'Typical <span translate="no">MOQ</span>: 5,000 – 10,000+ pcs',
+        c1_link: 'Request Samples →',
+
+        c2_tag: 'Rollstock & Film',
+        c2_title: 'High-Barrier Films',
+        c2_desc: 'Precision-engineered multi-layer barrier rollstock and lidding films built for high-speed VFFS, HFFS, stick-pack, and sachet filling lines with tight gauge tolerance and reliable seal integrity.',
+        c2_li1: 'Ultra-low OTR & WVTR foil, EVOH, and ALOX barrier structures',
+        c2_li2: 'High-heat retort, frozen, and hot-fill sealant formulations',
+        c2_li3: 'FDA 21 CFR Compliant Materials & solvent-free lamination options',
+        c2_moq: 'Custom slit widths & 3"/6" cores',
+        c2_link: 'Request Spec Sheet →',
+
+        c3_tag: 'Liquid & Refill',
+        c3_title: 'Spout Pouches',
+        c3_desc: 'Leak-tested liquid packaging engineered for beverages, functional gels, sauces, baby food, and eco-friendly personal care refills—reducing shipping weight and plastic usage versus rigid bottles.',
+        c3_li1: 'Top-center & corner fitments (8.6mm to 33mm spout diameters)',
+        c3_li2: 'Tamper-evident, flip-top, and child-safe anti-choke caps',
+        c3_li3: 'Burst, drop, and vacuum leak QC performed on every lot',
+        c3_moq: '50ml to 5L custom capacities',
+        c3_link: 'Request Samples →',
+
+        c4_tag: 'K-Beauty Grade',
+        c4_title: 'Cosmetic & Skincare Packaging',
+        c4_desc: 'Access Korea’s world-leading cosmetics packaging ecosystem directly. From precision airless pumps and soft-touch PE/ABL tubes to luxury bottles, jars, and foil sample sachets.',
+        c4_li1: 'Airless pump bottles, dropper bottles, PCR jars & squeeze tubes',
+        c4_li2: 'In-house silk-screen printing, hot stamping, frosting & UV coating',
+        c4_li3: 'Manufactured by CGMP & ISO 22716-aligned Korean specialists',
+        c4_moq: 'Stock & custom tooling available',
+        c4_link: 'Request Catalog →',
+
+        why_eyebrow: 'Why Korea & Quality Assurance',
+        why_title: 'Factory-Direct Quality Without the Overseas Friction',
+        why_p1: 'South Korea’s Gyeonggi industrial corridor is home to decades-old packaging converters serving global food, coffee, and K-beauty brands—yet most high-craft factories lack dedicated English export teams.',
+        why_p2: '<span translate="no">KorPack Supply</span> bridges that gap directly on the ground, giving US distributors and brands transparent factory pricing with zero language or quality-control blind spots.',
+        why_comp_title: 'Partner Manufacturing Compliance',
+        why_comp_desc: 'Manufactured at Certified Korean Partner Facilities (<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>)',
+        badge_fda: 'FDA 21 CFR Compliant Materials',
+
+        qa1_title: 'Partner Factory QC Standards',
+        qa1_desc: 'Partner facilities perform pre-shipment seal-strength, leak/drop, dimensional, and print color checks under their <span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, and <span translate="no">CGMP</span> quality systems, supported by pre-shipment photo and video verification.',
+        qa2_title: '3–4 Weeks Production Lead Time (<span translate="no">FOB</span> Korea)',
+        qa2_desc: 'Standard production typically takes 3–4 weeks (<span translate="no">FOB</span> Korea) after artwork and tooling approval (custom molds/peak seasons quoted separately), with direct ocean and air freight from Busan/Incheon to major US ports.',
+        qa3_title: 'Dedicated English Export Managing',
+        qa3_desc: 'Work with one responsive English-speaking export manager in Korea who coordinates dielines, prepress proofing, factory audits, and US customs paperwork end-to-end.',
+        qa4_title: 'KORUS FTA Origin Support',
+        qa4_desc: 'We provide KORUS FTA Certificate of Origin (C/O) documentation per shipment, eliminating base MFN duties (3%–5.3% to 0%) and waiving the 0.3464% CBP Merchandise Processing Fee (MPF), subject to applicable U.S. federal surcharges.',
+
+        proc_eyebrow: 'Simple Onboarding',
+        proc_title: 'From Sample Kit to US Port Delivery',
+        st1_title: 'Spec Review & Sample Kit',
+        st1_desc: 'Share target dimensions, barrier needs, and volume. We ship curated Korean stock samples for hands-on testing.',
+        st2_title: 'Transparent Quote & Proof',
+        st2_desc: 'Receive initial sourcing feedback and itemized <span translate="no">FOB</span>/<span translate="no">DDP</span> quote timeline within 1 business day, followed by dieline prepress verification and print proof approval.',
+        st3_title: 'Production & Lot QC',
+        st3_desc: 'Typical 3–4 weeks production lead time (<span translate="no">FOB</span> Korea) at certified partner facilities with pre-shipment photo/video QC verification.',
+        st4_title: 'KORUS FTA Shipping',
+        st4_desc: 'Air express or ocean freight from Busan/Incheon with full commercial invoice, packing list, and <span translate="no">KORUS FTA</span> C/O.',
+
+        rfq_eyebrow: 'Sample Kit & RFQ',
+        rfq_title: 'Request a Physical Sample Kit or Custom Quote',
+        rfq_desc: 'Evaluating a Korea packaging backup or quoting a new SKU? Tell us your target product and estimated volume—we typically respond within one business day with matched factory options and sample kit dispatch details.',
+        desk_label: 'Direct Export Desk',
+        desk_name: 'Jaemin Chun',
+        desk_role: 'Founder &amp; Export Manager &bull; <span translate="no">KorPack Supply</span>',
+        btn_copy_email: 'Copy Email',
+        desk_loc_label: 'Location:',
+        desk_loc_val: 'Gyeonggi-do / Seoul Metro, South Korea',
+        desk_sla_label: 'Response SLA:',
+        desk_sla_val: 'Within 24 business hours (US & KST aligned)',
+
+        form_title: 'Quick RFQ & Sample Request',
+        form_subtitle: 'Submitting opens your email client pre-addressed to <strong class="text-slate-700" translate="no">jaemin@korpacksupply.com</strong> with your structured inquiry ready to send.',
+        lbl_company: 'Company / Brand Name *',
+        ph_company: 'e.g., Pacific Packaging Co.',
+        lbl_name: 'Your Name *',
+        ph_name: 'e.g., Alex Morgan',
+        lbl_btype: 'Business Type',
+        opt_bt1: 'US Packaging Distributor / Broker',
+        opt_bt2: 'Indie Beauty / Skincare Brand',
+        opt_bt3: 'Specialty Coffee / Tea Brand',
+        opt_bt4: 'Wellness / Supplement / Food Brand',
+        opt_bt5: 'Other US Importer / CPG',
+        lbl_product: 'Target Packaging Product *',
+        opt_p1: 'Custom Laminated Stand-up Pouches',
+        opt_p2: 'High-Barrier Films / Rollstock',
+        opt_p3: 'Spout Pouches',
+        opt_p4: 'Cosmetic & Skincare Packaging',
+        opt_p5: 'Multiple Categories / Full Sample Kit',
+        lbl_qty: 'Estimated Order Quantity *',
+        opt_q1: 'Sample Kit First / Evaluating',
+        opt_q2: '5,000 – 25,000 units',
+        opt_q3: '25,000 – 100,000 units',
+        opt_q4: '100,000 – 500,000 units',
+        opt_q5: '500,000+ units / Ongoing Distributor Program',
+        lbl_dest: 'US Destination State / Port',
+        ph_dest: 'e.g., California / LA Port',
+        lbl_notes: 'Specifications, Dimensions, or Sample Kit Notes',
+        ph_notes: 'Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for a sample kit...',
+        btn_submit: 'Send Inquiry via Email',
+        btn_copy_summary: 'Copy Summary',
+        rfq_feedback: 'Your email client has been opened with your RFQ addressed to <strong translate="no">jaemin@korpacksupply.com</strong>. If it did not open automatically, click <strong>Copy Summary</strong> and email us directly.',
+        rfq_freight_note: "Stock samples may be provided subject to factory availability and buyer qualification (international courier freight billed to buyer's FedEx/DHL account).",
+        footer_loc: 'Gyeonggi-do, Republic of Korea',
+        footer_hours: 'US Business Hours Overlap Support',
+        footer_disclaimer: 'Listed MOQs, lead times, and certifications (ISO, CGMP, FDA 21 CFR) reflect partner factory capabilities and are subject to final specification review. U.S. duty rates and KORUS FTA eligibility depend on final HS classification and CBP regulations.',
+        _copied: 'Copied!',
+      },
+      ko: {
+        _title: '코팩서플라이 (KorPack Supply) | 화장품 용기·패키징 미국 수출 소싱',
+        nav_subtitle: '화장품 용기·패키징 수출 소싱',
+        nav_capabilities: '취급 품목',
+        nav_why_korea: '수출 운영 방식',
+        nav_process: '진행 절차',
+        nav_contact: '문의하기',
+        nav_cta: '샘플·협력 문의',
+
+        hero_badge: '한국 제조사 직소싱 • 한미 FTA 원산지 대응',
+        hero_title: '미국 브랜드·유통사 대상 화장품 용기·패키징 수출 소싱',
+        hero_desc: '<strong class="text-white font-semibold" translate="no">KorPack Supply</strong>는 미국 인디 뷰티·커피·소비재 브랜드와 현지 패키징 유통사에 한국산 용기와 연포장재를 공급하는 수출 전문 상사입니다. <strong class="text-white font-semibold">국내 상차도 및 <span translate="no">FOB</span> 직수출</strong>, <strong class="text-white font-semibold">샘플 대응 및 영문 견적 전담</strong>, 초도 <strong class="text-white font-semibold"><span translate="no">MOQ</span> 협의</strong>까지 수출 실무 전반을 직접 처리합니다.',
+        hero_cta_primary: '샘플·파트너 문의',
+        hero_cta_secondary: '취급 품목 보기',
+        stat1_val: 'FTA 기본관세 0%',
+        stat1_label: '한미 FTA 특혜관세·MPF 면제 지원',
+        stat2_val: '3~4주',
+        stat2_label: '표준 생산 납기 (<span translate="no">FOB</span> Korea)',
+        stat3_label: '국내 인증 파트너 공장 협업',
+
+        snap_eyebrow: '운영 현황',
+        snap_title: '수출 실무 운영 지표',
+        snap_badge: '직수출 전담',
+        metric1_label: '국내 선별 인증 제조사',
+        metric2_label: '국내 직접 제조 품목',
+        metric3_val: '영업일 24h',
+        metric3_label: '1차 소싱 검토 회신',
+        metric4_val: '소량 대응',
+        metric4_label: '초도 <span translate="no">MOQ</span> 협의',
+        snap_b1_title: '한미 FTA 원산지 증명 대응',
+        snap_b1_desc: '수출 건별 한미 FTA 원산지증명서(C/O) 발급을 지원해 미국 수입사의 기본관세(일반 3~5.3% → FTA 0%) 및 물품취급수수료(MPF 0.3464%) 면제 혜택을 적용받도록 돕습니다. (미국 연방 추가관세는 별도 부과)',
+        snap_b2_title: 'FDA 21 CFR 적합 원단·자재',
+        snap_b2_desc: '미국 식품접촉 및 화장품 기준에 부합하는 고차단 배리어 필름, 무용제 합지, 클린룸 생산 용기를 선별 공급합니다.',
+        snap_b3_title: '국내 상차도·FOB 직수출 병행',
+        snap_b3_desc: '국내 인증 파트너 공장(<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>)과 협업하며, 제조사 여건에 맞춰 국내 상차도 납품과 <span translate="no">FOB</span> 직수출을 병행합니다.',
+        snap_direct_label: '수출 직통 문의:',
+        snap_quote_link: '문의하기 →',
+
+        cap_eyebrow: '취급 품목',
+        cap_title: '화장품 용기·연포장재 수출 소싱 품목',
+        cap_desc: '미국 바이어의 발주 품목과 수량에 맞는 국내 전문 제조사를 연결합니다. 영문 사양 정리, 샘플 발송, 출하 납기 관리를 한 창구에서 맡습니다.',
+
+        c1_tag: '연포장 파우치',
+        c1_title: '스탠드업·맞춤 합지 파우치',
+        c1_desc: '스페셜티 커피, 건강기능식품, 파우더, 스낵, 펫 간식용 스탠드업·방형(박스형)·가제트 파우치. 그라비아(최대 10도) 및 소량 디지털 인쇄 모두 취급합니다.',
+        c1_li1: '무광, 소프트터치, 부분 유광, 메탈릭 후가공',
+        c1_li2: '커피 원웨이 가스배출 밸브, 일반 지퍼 및 포켓 지퍼 사양',
+        c1_li3: 'PET/AL/PE, PET/VMPET/PE 및 재활용 단일 PE 원단 구조',
+        c1_moq: '기본 <span translate="no">MOQ</span>: 5,000 ~ 10,000매',
+        c1_link: '품목 문의 →',
+
+        c2_tag: '롤스톡·필름',
+        c2_title: '고차단 배리어 필름·롤스톡',
+        c2_desc: '고속 자동 포장기(VFFS·HFFS), 스틱팩, 사쉐 충진 라인용 다층 배리어 롤 필름 및 리드지. 균일한 두께 편차와 안정적인 실링 강도를 유지합니다.',
+        c2_li1: '알루미늄·EVOH·ALOX 기반 저투습·저산소차단 원단',
+        c2_li2: '레토르트, 냉동, 고온 충진용 실란트 사양',
+        c2_li3: 'FDA 21 CFR 적합 자재 및 무용제 합지 대응',
+        c2_moq: '맞춤 슬리팅 폭 및 3"/6" 지관 대응',
+        c2_link: '사양 문의 →',
+
+        c3_tag: '액상·리필',
+        c3_title: '스파우트 파우치',
+        c3_desc: '음료, 기능성 젤, 소스, 이유식, 화장품 리필용 액상 파우치. 경질 용기 대비 해상 운임과 플라스틱 사용량을 줄이는 미국 리필 시장 주력 품목입니다.',
+        c3_li1: '상단 중앙 및 코너 스파우트 (8.6mm~33mm 구경)',
+        c3_li2: '변조방지 캡, 플립탑 캡, 어린이 안전캡 적용',
+        c3_li3: '로트별 파열·낙하·진공 누수 검수 진행',
+        c3_moq: '50ml ~ 5L 맞춤 용량 제작',
+        c3_link: '품목 문의 →',
+
+        c4_tag: '화장품 용기',
+        c4_title: '화장품·스킨케어 용기',
+        c4_desc: '미국 인디·중견 뷰티 브랜드 대상 화장품 용기 및 부자재 수출 소싱. 에어리스 펌프, PE/ABL 튜브, 스포이드 병, 크림 자, 샘플 파우치 등 <span translate="no">OEM/ODM</span> 대응.',
+        c4_li1: '에어리스 펌프, 드로퍼 병, PCR 자, 화장품 튜브',
+        c4_li2: '실크 인쇄, 금박(핫스탬핑), 부식, UV 코팅 후가공',
+        c4_li3: 'CGMP 및 ISO 22716 기준 국내 전문 제조사 생산',
+        c4_moq: '기성 금형 및 신규 금형 개발 협의',
+        c4_link: '품목 문의 →',
+
+        why_eyebrow: '수출 운영 방식',
+        why_title: '공장은 생산에 집중, 수출 실무는 코팩서플라이가 전담',
+        why_p1: '화성·안산·시흥·평택 등 경기권 산업단지에는 품질이 검증된 패키징 공장이 많지만, 영문 영업과 미국 수출 통관을 전담할 인력을 별도로 두기 어렵습니다.',
+        why_p2: '<span translate="no">KorPack Supply</span>는 미국 바이어 발굴부터 영문 견적, 샘플 발송, 선적 서류까지 직접 처리합니다. 국내 제조사는 기존 방식대로 생산과 납품에만 집중하면 됩니다.',
+        why_comp_title: '파트너 제조사 품질 기준',
+        why_comp_desc: '국내 선별 인증 제조사 생산 (<span translate="no">ISO 9001</span>, <span translate="no">ISO 22000</span>, <span translate="no">CGMP</span>)',
+        badge_fda: 'FDA 21 CFR 적합 원단',
+
+        qa1_title: '제조사 기준 출하 검수',
+        qa1_desc: '파트너 제조사의 <span translate="no">ISO 9001</span>·<span translate="no">ISO 22000</span>·<span translate="no">CGMP</span> 품질 기준에 따라 출고 전 실링 강도, 누수·낙하, 치수 및 인쇄 색상 검수를 실시하며, 출하 전 사진·영상 확인 절차를 병행합니다.',
+        qa2_title: '3~4주 표준 생산 납기 (<span translate="no">FOB</span> Korea)',
+        qa2_desc: '동판 및 사양 확정 후 표준 생산 납기는 통상 3~4주(<span translate="no">FOB</span> Korea) 소요되며(신규 금형·성수기 별도 협의), 부산·인천항 해상 및 항공 선적을 지원합니다.',
+        qa3_title: '샘플 대응 및 영문 견적 전담',
+        qa3_desc: '미국 바이어와의 영문 협의, 칼선(도면) 검수, 기성·맞춤 샘플 발송, 수출 통관 서류 작성까지 실무 담당자가 직접 처리합니다.',
+        qa4_title: '한미 FTA 원산지 서류 지원',
+        qa4_desc: '수출 건별 한미 FTA 원산지증명서(C/O) 발급을 지원해 미국 수입사의 기본관세(일반 3~5.3% → FTA 0%) 및 물품취급수수료(MPF 0.3464%) 면제 혜택을 적용받도록 돕습니다. (미국 연방 추가관세는 별도 부과)',
+
+        proc_eyebrow: '진행 절차',
+        proc_title: '샘플 확인부터 미국 선적까지 4단계',
+        st1_title: '사양 확인 및 샘플 발송',
+        st1_desc: '품목 규격, 원단 사양, 예상 수량을 확인하고 기성 샘플로 품질을 사전 점검합니다.',
+        st2_title: '영문 견적 및 인쇄 교정',
+        st2_desc: '영업일 24시간 내 1차 소싱 검토 및 견적 일정을 회신드리며, 확정 단가 산출 후 디자인 칼선과 인쇄 교정을 진행합니다.',
+        st3_title: '생산 및 출하 검수',
+        st3_desc: '국내 선별 인증 제조사에서 통상 3~4주(<span translate="no">FOB</span> Korea) 일정으로 생산하고, 출고 전 사진·영상 검수를 확인합니다.',
+        st4_title: '국내 상차도·FOB 선적',
+        st4_desc: '제조사 여건에 맞춰 국내 상차도 또는 부산·인천항 <span translate="no">FOB</span> 선적을 진행하며 인보이스·패킹리스트·<span translate="no">KORUS FTA</span> C/O를 발급합니다.',
+
+        rfq_eyebrow: '샘플 · 수출 협력 문의',
+        rfq_title: '샘플 요청 또는 수출 협력 문의',
+        rfq_desc: '미국 바이어의 패키징 견적 요청은 물론, 미국 수출 판로를 검토 중인 국내 제조사의 카탈로그·단가표 공유도 환영합니다. 영업일 24시간 내 회신합니다.',
+        desk_label: '수출 담당 창구',
+        desk_name: '천재민',
+        desk_role: '대표 · 수출 총괄 &bull; <span translate="no">KorPack Supply</span>',
+        btn_copy_email: '이메일 복사',
+        desk_loc_label: '소재지:',
+        desk_loc_val: '대한민국 경기도',
+        desk_sla_label: '회신 기준:',
+        desk_sla_val: '영업일 24시간 내 회신 (미국 업무시간 병행)',
+
+        form_title: '간편 견적 · 협력 문의',
+        form_subtitle: '제출 버튼을 누르면 <strong class="text-slate-700" translate="no">jaemin@korpacksupply.com</strong>으로 문의 내용이 정리된 메일 창이 열리며, 요약본이 클립보드에 자동 복사됩니다.',
+        lbl_company: '회사명 / 브랜드명 *',
+        ph_company: '예: (주)한국패키징',
+        lbl_name: '담당자 성함 *',
+        ph_name: '예: 홍길동 팀장',
+        lbl_btype: '문의 유형',
+        opt_bt1: '미국 패키징 유통사 / 브로커',
+        opt_bt2: '인디 뷰티 / 스킨케어 브랜드',
+        opt_bt3: '스페셜티 커피 / 차 브랜드',
+        opt_bt4: '건강기능식품 / 식품 브랜드',
+        opt_bt5: '국내 패키징 제조사 (수출 협력 / 카탈로그 공유)',
+        lbl_product: '대상 품목 *',
+        opt_p1: '스탠드업·맞춤 합지 파우치',
+        opt_p2: '고차단 배리어 필름·롤스톡',
+        opt_p3: '스파우트 파우치',
+        opt_p4: '화장품·스킨케어 용기',
+        opt_p5: '복합 품목 / 종합 샘플 키트',
+        lbl_qty: '예상 수량 / MOQ *',
+        opt_q1: '샘플 먼저 확인 / 단가 검토',
+        opt_q2: '5,000 ~ 25,000개',
+        opt_q3: '25,000 ~ 100,000개',
+        opt_q4: '100,000 ~ 500,000개',
+        opt_q5: '500,000개 이상 / 정기 공급',
+        lbl_dest: '납품 조건 / 도착지',
+        ph_dest: '예: 국내 상차도 / FOB 부산 / 미국 LA항',
+        lbl_notes: '규격, 원단 사양 또는 협력 문의 내용',
+        ph_notes: '취급 품목 규격, 기본 MOQ, 평균 납기 또는 샘플 수령 주소를 남겨 주세요.',
+        btn_submit: '이메일로 문의 보내기',
+        btn_copy_summary: '요약 복사',
+        rfq_feedback: '문의 내용이 클립보드에 복사되었으며 <strong translate="no">jaemin@korpacksupply.com</strong> 메일 창이 열렸습니다. 메일 앱이 열리지 않으면 <strong>요약 복사</strong> 후 직접 메일로 붙여넣어 보내 주세요.',
+        rfq_freight_note: '사전 협의된 바이어에 한해 제조사 재고 범위 내 기성 샘플 지원이 가능하며, 해외 특송 운임은 바이어 FedEx/DHL 착불 계정 기준입니다.',
+        footer_loc: '대한민국 경기도',
+        footer_hours: '미국 업무시간 병행 대응',
+        footer_disclaimer: '표기된 MOQ, 납기 및 품질 인증(ISO, CGMP, FDA 21 CFR)은 협력 제조사 보유 기준이며 최종 사양 협의에 따라 달라질 수 있습니다. 미국 수입 관세율 및 한미 FTA 적용 여부는 최종 HS코드와 미국 세관(CBP) 기준을 따릅니다.',
+        _copied: '복사됨!',
+      },
+    };
+
+    let currentLang = 'en';
+
+    function setGoogleNoTranslateMeta(enable) {
+      let meta = document.querySelector('meta[name="google"][content="notranslate"]');
+      if (enable) {
+        if (!meta) {
+          meta = document.createElement('meta');
+          meta.name = 'google';
+          meta.content = 'notranslate';
+          document.head.appendChild(meta);
+        }
+      } else if (meta) {
+        meta.remove();
+      }
+    }
+
+    function setLanguage(lang, persist = true) {
+      const target = lang === 'ko' ? 'ko' : 'en';
+      currentLang = target;
+      const dict = I18N[target];
+
+      document.documentElement.lang = target;
+      document.title = dict._title;
+      setGoogleNoTranslateMeta(target === 'ko');
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key] !== undefined) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+
+      const btnEn = document.getElementById('langBtnEn');
+      const btnKo = document.getElementById('langBtnKo');
+      if (target === 'ko') {
+        btnKo.className = 'px-2.5 py-1 rounded-md transition-colors cursor-pointer bg-navy-900 text-white shadow-sm';
+        btnKo.setAttribute('aria-pressed', 'true');
+        btnEn.className = 'px-2.5 py-1 rounded-md transition-colors cursor-pointer text-slate-600 hover:text-navy-900';
+        btnEn.setAttribute('aria-pressed', 'false');
+      } else {
+        btnEn.className = 'px-2.5 py-1 rounded-md transition-colors cursor-pointer bg-navy-900 text-white shadow-sm';
+        btnEn.setAttribute('aria-pressed', 'true');
+        btnKo.className = 'px-2.5 py-1 rounded-md transition-colors cursor-pointer text-slate-600 hover:text-navy-900';
+        btnKo.setAttribute('aria-pressed', 'false');
+      }
+
+      if (persist) {
+        try {
+          localStorage.setItem('korpack_lang', target);
+        } catch (e) {}
+      }
+    }
+
+    function initLanguage() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      let saved = null;
+      try {
+        saved = localStorage.getItem('korpack_lang');
+      } catch (e) {}
+      const initial = (urlLang === 'ko' || urlLang === 'en') ? urlLang : (saved === 'ko' ? 'ko' : 'en');
+      setLanguage(initial, false);
+    }
 
     function selectProduct(productName) {
       const sel = document.getElementById('product');
@@ -610,13 +1033,36 @@
     }
 
     function buildRfqPayload() {
-      const company = document.getElementById('company').value.trim() || '(Company Name)';
-      const contactName = document.getElementById('contactName').value.trim() || '(Contact Name)';
-      const buyerType = document.getElementById('buyerType').value;
-      const product = document.getElementById('product').value;
-      const quantity = document.getElementById('quantity').value;
-      const destination = document.getElementById('destination').value.trim() || 'USA';
-      const notes = document.getElementById('notes').value.trim() || 'Please share capability sheet and sample kit options.';
+      const company = document.getElementById('company').value.trim() || (currentLang === 'ko' ? '(회사명)' : '(Company Name)');
+      const contactName = document.getElementById('contactName').value.trim() || (currentLang === 'ko' ? '(담당자명)' : '(Contact Name)');
+      const buyerTypeSel = document.getElementById('buyerType');
+      const productSel = document.getElementById('product');
+      const qtySel = document.getElementById('quantity');
+      const buyerType = buyerTypeSel.options[buyerTypeSel.selectedIndex].text;
+      const product = productSel.options[productSel.selectedIndex].text;
+      const quantity = qtySel.options[qtySel.selectedIndex].text;
+      const destination = document.getElementById('destination').value.trim() || (currentLang === 'ko' ? '협의' : 'USA');
+      const notes = document.getElementById('notes').value.trim() || (currentLang === 'ko' ? '상세 상담 및 샘플/자료 회신 요청드립니다.' : 'Please share capability sheet and sample kit options.');
+
+      if (currentLang === 'ko') {
+        const subject = `[수출 협력 / 견적 문의] ${product} - ${company}`;
+        const body = [
+          '안녕하세요, 코팩서플라이 천재민 대표님.',
+          '',
+          '아래 내용으로 패키징 수출 협력 / 견적 문의드립니다:',
+          '',
+          `- 회사명/브랜드명: ${company}`,
+          `- 담당자 성함: ${contactName}`,
+          `- 문의 유형: ${buyerType}`,
+          `- 대상 품목: ${product}`,
+          `- 예상 수량/MOQ: ${quantity}`,
+          `- 납품 조건/도착지: ${destination}`,
+          `- 상세 내용: ${notes}`,
+          '',
+          '확인 후 회신 부탁드립니다.',
+        ].join('\n');
+        return { subject, body };
+      }
 
       const subject = `[RFQ / Sample Kit] ${product} - ${company}`;
       const body = [
@@ -647,11 +1093,15 @@
       document.getElementById('rfqFeedback').classList.remove('hidden');
     }
 
-    function copyToClipboard(text, labelEl, originalText) {
+    function copyToClipboard(text, labelEl, originalKey) {
+      const copiedText = I18N[currentLang]._copied;
+      const reset = () => {
+        setTimeout(() => { labelEl.textContent = I18N[currentLang][originalKey]; }, 2000);
+      };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(() => {
-          labelEl.textContent = 'Copied!';
-          setTimeout(() => { labelEl.textContent = originalText; }, 2000);
+          labelEl.textContent = copiedText;
+          reset();
         });
       } else {
         const ta = document.createElement('textarea');
@@ -660,19 +1110,21 @@
         ta.select();
         document.execCommand('copy');
         document.body.removeChild(ta);
-        labelEl.textContent = 'Copied!';
-        setTimeout(() => { labelEl.textContent = originalText; }, 2000);
+        labelEl.textContent = copiedText;
+        reset();
       }
     }
 
     function copyDirectEmail() {
-      copyToClipboard('jaemin@korpacksupply.com', document.getElementById('copyEmailLabel'), 'Copy Email');
+      copyToClipboard('jaemin@korpacksupply.com', document.getElementById('copyEmailLabel'), 'btn_copy_email');
     }
 
     function copyRfqText() {
       const { subject, body } = buildRfqPayload();
-      copyToClipboard(`To: jaemin@korpacksupply.com\nSubject: ${subject}\n\n${body}`, document.getElementById('copyRfqLabel'), 'Copy Summary');
+      copyToClipboard(`To: jaemin@korpacksupply.com\nSubject: ${subject}\n\n${body}`, document.getElementById('copyRfqLabel'), 'btn_copy_summary');
     }
+
+    initLanguage();
   </script>
 </body>
 </html>
