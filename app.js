@@ -216,11 +216,13 @@ const I18N = {
     desk_sla_val: 'Within 1 business day (24h)',
 
     form_title: 'Sample kit and RFQ inquiry',
-    form_sub: 'Submitting copies your summary and opens an email addressed to <strong translate="no">jaemin@korpacksupply.com</strong>.',
+    form_sub: 'Submit directly below for initial sourcing feedback from <strong translate="no">jaemin@korpacksupply.com</strong> within one business day.',
     lbl_company: 'Company or brand name *',
     ph_company: 'e.g., Pacific Packaging Co.',
     lbl_name: 'Your name *',
     ph_name: 'e.g., Alex Morgan',
+    lbl_email: 'Work email *',
+    ph_email: 'e.g., alex@pacificpackaging.com',
     lbl_btype: 'Business type',
     opt_bt1: 'US Packaging Distributor / Broker',
     opt_bt2: 'Indie Beauty / Skincare Brand',
@@ -243,15 +245,17 @@ const I18N = {
     ph_dest: 'e.g., California / LA Port',
     lbl_notes: 'Specifications, dimensions, or sample kit notes',
     ph_notes: 'Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for stock samples...',
-    btn_submit: 'Send inquiry via email',
+    btn_submit: 'Submit inquiry',
     btn_copy_summary: 'Copy summary',
-    rfq_feedback: 'Your summary has been copied and your email client opened to <strong translate="no">jaemin@korpacksupply.com</strong>. If no email window appeared, paste the copied summary directly into your email.',
+    rfq_feedback: 'Inquiry received. Our team in South Korea will respond within 24 hours.',
     rfq_freight_note: "Stock samples may be provided subject to factory availability and buyer qualification (international courier freight billed to buyer's FedEx/DHL account).",
 
     footer_loc: 'Gyeonggi-do, Republic of Korea',
     footer_hours: 'US Business Hours Overlap Support',
     footer_disclaimer: 'Listed MOQs, lead times, and certifications (ISO, CGMP, FDA 21 CFR) reflect partner factory capabilities and are subject to final specification review. U.S. duty rates and KORUS FTA eligibility depend on final HS classification and CBP regulations.',
     _copied: 'Copied',
+    _sending: 'Sending...',
+    _rfq_error: 'Unable to submit right now. Please click "Copy summary" and email jaemin@korpacksupply.com directly.',
   },
   ko: {
     _title: '코팩서플라이 (KorPack Supply) | 화장품 용기·패키징 미국 수출 소싱',
@@ -319,11 +323,13 @@ const I18N = {
     desk_sla_val: '영업일 24시간 내 1차 회신',
 
     form_title: '간편 견적 · 협력 문의',
-    form_sub: '제출 시 문의 요약본이 클립보드에 자동 복사되며 <strong translate="no">jaemin@korpacksupply.com</strong> 메일 창이 열립니다.',
+    form_sub: '아래 양식을 제출하시면 <strong translate="no">jaemin@korpacksupply.com</strong>으로 즉시 접수되며 영업일 24시간 내 회신드립니다.',
     lbl_company: '회사명 / 브랜드명 *',
     ph_company: '예: (주)한국패키징',
     lbl_name: '담당자 성함 *',
     ph_name: '예: 홍길동 팀장',
+    lbl_email: '업무용 이메일 *',
+    ph_email: '예: sales@company.co.kr',
     lbl_btype: '문의 유형',
     opt_bt1: '미국 패키징 유통사 / 브로커',
     opt_bt2: '인디 뷰티 / 스킨케어 브랜드',
@@ -346,15 +352,17 @@ const I18N = {
     ph_dest: '예: 국내 상차도 / FOB 부산 / 미국 LA항',
     lbl_notes: '규격, 원단 사양 또는 협력 문의 내용',
     ph_notes: '취급 품목 규격, 기본 MOQ, 평균 납기 또는 샘플 수령 주소를 남겨 주세요.',
-    btn_submit: '이메일로 문의 보내기',
+    btn_submit: '문의 즉시 접수',
     btn_copy_summary: '요약 복사',
-    rfq_feedback: '문의 내용이 클립보드에 복사되었으며 <strong translate="no">jaemin@korpacksupply.com</strong> 메일 창이 열렸습니다. 메일 앱이 열리지 않으면 복사된 내용을 직접 메일로 붙여넣어 보내 주세요.',
+    rfq_feedback: 'Inquiry received. Our team in South Korea will respond within 24 hours. (문의가 정상 접수되었습니다. 영업일 24시간 내 회신드리겠습니다.)',
     rfq_freight_note: '사전 협의된 바이어에 한해 제조사 재고 범위 내 기성 샘플 지원이 가능하며, 해외 특송 운임은 바이어 FedEx/DHL 착불 계정 기준입니다.',
 
     footer_loc: '대한민국 경기도',
     footer_hours: '미국 업무시간 병행 대응',
     footer_disclaimer: '표기된 MOQ, 납기 및 품질 인증(ISO, CGMP, FDA 21 CFR)은 협력 제조사 보유 기준이며 최종 사양 협의에 따라 달라질 수 있습니다. 미국 수입 관세율 및 한미 FTA 적용 여부는 최종 HS코드와 미국 세관(CBP) 기준을 따릅니다.',
     _copied: '복사됨',
+    _sending: '전송 중...',
+    _rfq_error: '전송 중 오류가 발생했습니다. "요약 복사" 버튼을 눌러 jaemin@korpacksupply.com으로 직접 발송해 주세요.',
   },
 };
 
@@ -484,6 +492,7 @@ function selectProductAndScroll(productValue) {
 function buildRfqPayload() {
   const company = document.getElementById('company').value.trim() || (currentLang === 'ko' ? '(회사명)' : '(Company Name)');
   const contactName = document.getElementById('contactName').value.trim() || (currentLang === 'ko' ? '(담당자명)' : '(Contact Name)');
+  const email = document.getElementById('email').value.trim() || (currentLang === 'ko' ? '(이메일)' : '(Work Email)');
   const buyerTypeSel = document.getElementById('buyerType');
   const productSel = document.getElementById('product');
   const qtySel = document.getElementById('quantity');
@@ -502,6 +511,7 @@ function buildRfqPayload() {
       '',
       `- 회사명/브랜드명: ${company}`,
       `- 담당자 성함: ${contactName}`,
+      `- 이메일: ${email}`,
       `- 문의 유형: ${buyerType}`,
       `- 대상 품목: ${product}`,
       `- 예상 수량/MOQ: ${quantity}`,
@@ -521,6 +531,7 @@ function buildRfqPayload() {
     '',
     `- Company: ${company}`,
     `- Contact Name: ${contactName}`,
+    `- Work Email: ${email}`,
     `- Business Type: ${buyerType}`,
     `- Target Product: ${product}`,
     `- Estimated Quantity: ${quantity}`,
@@ -576,14 +587,63 @@ function copyRfqText() {
   );
 }
 
-function handleRfqSubmit(e) {
+async function handleRfqSubmit(e) {
   e.preventDefault();
-  copyRfqText();
-  const { subject, body } = buildRfqPayload();
-  const mailto = `mailto:jaemin@korpacksupply.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  window.location.href = mailto;
+  const form = e.target;
+  const submitBtn = document.getElementById('rfqSubmitBtn');
   const fb = document.getElementById('rfqFeedback');
-  if (fb) fb.classList.add('is-visible');
+  const subjectInput = document.getElementById('web3Subject');
+
+  // Honeypot spam check
+  if (form.elements.botcheck && form.elements.botcheck.checked) {
+    return;
+  }
+
+  const { subject } = buildRfqPayload();
+  if (subjectInput) {
+    subjectInput.value = subject;
+  }
+
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = I18N[currentLang]._sending;
+  }
+  if (fb) {
+    fb.classList.remove('is-visible', 'is-error');
+  }
+
+  try {
+    const formData = new FormData(form);
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        Accept: 'application/json',
+      },
+    });
+    const data = await res.json();
+
+    if (res.ok && data.success) {
+      if (fb) {
+        fb.textContent = I18N[currentLang].rfq_feedback;
+        fb.classList.remove('is-error');
+        fb.classList.add('is-visible');
+      }
+      form.reset();
+    } else {
+      throw new Error(data.message || 'Submission failed');
+    }
+  } catch (err) {
+    if (fb) {
+      fb.textContent = I18N[currentLang]._rfq_error;
+      fb.classList.add('is-error', 'is-visible');
+    }
+  } finally {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = I18N[currentLang].btn_submit;
+    }
+  }
 }
 
 function initHeaderScroll() {

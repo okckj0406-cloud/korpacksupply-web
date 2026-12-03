@@ -910,6 +910,18 @@ html[lang="ko"] .hero-title {
   display: block;
 }
 
+.rfq-feedback.is-error {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
+
+.btn-primary:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
 .rfq-note {
   margin: 0.5rem 0 0;
   padding-top: 1rem;

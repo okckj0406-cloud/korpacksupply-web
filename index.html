@@ -298,10 +298,15 @@
           <div class="rfq-panel reveal">
             <h3 class="rfq-panel-title" data-i18n="form_title">Sample kit and RFQ inquiry</h3>
             <p class="rfq-panel-sub" data-i18n-html="form_sub">
-              Submitting copies your summary and opens an email addressed to <strong translate="no">jaemin@korpacksupply.com</strong>.
+              Submit directly below for initial sourcing feedback from <strong translate="no">jaemin@korpacksupply.com</strong> within one business day.
             </p>
 
-            <form id="rfqForm" class="rfq-form" onsubmit="handleRfqSubmit(event)">
+            <form id="rfqForm" class="rfq-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="handleRfqSubmit(event)">
+              <input type="hidden" name="access_key" value="c4789502-a952-4946-8f45-62a11b95f78d" />
+              <input type="hidden" name="subject" id="web3Subject" value="[RFQ / Sample Kit] KorPack Supply Website Inquiry" />
+              <input type="hidden" name="from_name" value="KorPack Supply Website" />
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true" />
+
               <div class="form-row">
                 <div class="field">
                   <label for="company" data-i18n="lbl_company">Company or brand name *</label>
@@ -309,14 +314,18 @@
                 </div>
                 <div class="field">
                   <label for="contactName" data-i18n="lbl_name">Your name *</label>
-                  <input id="contactName" name="contactName" type="text" required placeholder="e.g., Alex Morgan" data-i18n-placeholder="ph_name" />
+                  <input id="contactName" name="name" type="text" required placeholder="e.g., Alex Morgan" data-i18n-placeholder="ph_name" />
                 </div>
               </div>
 
               <div class="form-row">
                 <div class="field">
+                  <label for="email" data-i18n="lbl_email">Work email *</label>
+                  <input id="email" name="email" type="email" required placeholder="e.g., alex@pacificpackaging.com" data-i18n-placeholder="ph_email" />
+                </div>
+                <div class="field">
                   <label for="buyerType" data-i18n="lbl_btype">Business type</label>
-                  <select id="buyerType" name="buyerType">
+                  <select id="buyerType" name="buyer_type">
                     <option value="US Packaging Distributor / Broker" data-i18n="opt_bt1">US Packaging Distributor / Broker</option>
                     <option value="Indie Beauty / Skincare Brand" data-i18n="opt_bt2">Indie Beauty / Skincare Brand</option>
                     <option value="Specialty Coffee / Tea Brand" data-i18n="opt_bt3">Specialty Coffee / Tea Brand</option>
@@ -324,9 +333,12 @@
                     <option value="Other US Importer / CPG" data-i18n="opt_bt5">Other US Importer / CPG</option>
                   </select>
                 </div>
+              </div>
+
+              <div class="form-row">
                 <div class="field">
                   <label for="product" data-i18n="lbl_product">Target packaging line *</label>
-                  <select id="product" name="product" required>
+                  <select id="product" name="product_line" required>
                     <option value="Custom Laminated Stand-up Pouches" data-i18n="opt_p1">Custom Laminated Stand-up Pouches</option>
                     <option value="High-Barrier Films" data-i18n="opt_p2">High-Barrier Films / Rollstock</option>
                     <option value="Spout Pouches" data-i18n="opt_p3">Spout Pouches</option>
@@ -334,12 +346,9 @@
                     <option value="Multiple Categories / Full Sample Kit" data-i18n="opt_p5">Multiple Categories / Full Sample Kit</option>
                   </select>
                 </div>
-              </div>
-
-              <div class="form-row">
                 <div class="field">
                   <label for="quantity" data-i18n="lbl_qty">Estimated order quantity *</label>
-                  <select id="quantity" name="quantity" required>
+                  <select id="quantity" name="estimated_quantity" required>
                     <option value="Sample kit first / Evaluating" data-i18n="opt_q1">Sample kit first / Evaluating</option>
                     <option value="5,000–25,000 units" data-i18n="opt_q2">5,000–25,000 units</option>
                     <option value="25,000–100,000 units" data-i18n="opt_q3">25,000–100,000 units</option>
@@ -347,26 +356,27 @@
                     <option value="500,000+ units / Ongoing distributor program" data-i18n="opt_q5">500,000+ units / Ongoing distributor program</option>
                   </select>
                 </div>
-                <div class="field">
-                  <label for="destination" data-i18n="lbl_dest">US destination state or port</label>
-                  <input id="destination" name="destination" type="text" placeholder="e.g., California / LA Port" data-i18n-placeholder="ph_dest" />
-                </div>
+              </div>
+
+              <div class="field">
+                <label for="destination" data-i18n="lbl_dest">US destination state or port</label>
+                <input id="destination" name="destination" type="text" placeholder="e.g., California / LA Port" data-i18n-placeholder="ph_dest" />
               </div>
 
               <div class="field">
                 <label for="notes" data-i18n="lbl_notes">Specifications, dimensions, or sample kit notes</label>
-                <textarea id="notes" name="notes" rows="3" placeholder="Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for stock samples..." data-i18n-placeholder="ph_notes"></textarea>
+                <textarea id="notes" name="message" rows="3" placeholder="Share dimensions, film/barrier preference, valve/zipper specs, or shipping address for stock samples..." data-i18n-placeholder="ph_notes"></textarea>
               </div>
 
               <div class="form-actions">
-                <button type="submit" class="btn-primary btn-primary-dark" data-i18n="btn_submit">Send inquiry via email</button>
+                <button type="submit" id="rfqSubmitBtn" class="btn-primary btn-primary-dark" data-i18n="btn_submit">Submit inquiry</button>
                 <button type="button" class="copy-summary-link" onclick="copyRfqText()">
                   <span id="copyRfqLabel" data-i18n="btn_copy_summary">Copy summary</span>
                 </button>
               </div>
 
-              <div id="rfqFeedback" class="rfq-feedback" data-i18n-html="rfq_feedback">
-                Your summary has been copied and your email client opened to <strong translate="no">jaemin@korpacksupply.com</strong>. If no email window appeared, paste the copied summary directly into your email.
+              <div id="rfqFeedback" class="rfq-feedback" role="status" aria-live="polite" data-i18n="rfq_feedback">
+                Inquiry received. Our team in South Korea will respond within 24 hours.
               </div>
 
               <p class="rfq-note" data-i18n="rfq_freight_note">
