@@ -383,12 +383,11 @@ function setGoogleNoTranslateMeta(enable) {
   }
 }
 
-function renderProductStage(index, animate = false) {
+function renderProductStage(index) {
   activeProductIndex = index;
   const item = PRODUCT_LINES[index];
   const lang = currentLang;
 
-  const imgEl = document.getElementById('capStageImg');
   const titleEl = document.getElementById('capStageTitle');
   const descEl = document.getElementById('capStageDesc');
   const specsEl = document.getElementById('capStageSpecs');
@@ -396,17 +395,12 @@ function renderProductStage(index, animate = false) {
   const moqValueEl = document.getElementById('capStageMoqValue');
   const ctaEl = document.getElementById('capStageCta');
 
-  if (animate && imgEl) {
-    imgEl.classList.add('is-swapping');
-    setTimeout(() => {
-      imgEl.src = item.image;
-      imgEl.alt = item.alt[lang];
-      imgEl.classList.remove('is-swapping');
-    }, 110);
-  } else if (imgEl) {
-    imgEl.src = item.image;
-    imgEl.alt = item.alt[lang];
-  }
+  document.querySelectorAll('.cap-stage-img').forEach((img, i) => {
+    img.classList.toggle('is-active', i === index);
+    if (PRODUCT_LINES[i]) {
+      img.alt = PRODUCT_LINES[i].alt[lang];
+    }
+  });
 
   if (titleEl) titleEl.textContent = item.title[lang];
   if (descEl) descEl.textContent = item.desc[lang];
