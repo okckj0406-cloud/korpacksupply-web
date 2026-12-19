@@ -1,3 +1,7 @@
+# Sensitive environment variables
+.env
+.env.*
+
 # Local AI agent skills & workspace metadata (excluded from public Pages repo)
 .agent/
 .agents/
